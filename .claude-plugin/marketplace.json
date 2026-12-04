@@ -1,0 +1,14 @@
+{
+  "name": "mcp-memory-service-claude-plugin",
+  "owner": { "name": "doobidoo", "url": "https://github.com/doobidoo" },
+  "metadata": {
+    "description": "The Claude Code plugin of MCP Memory Service. Mirrored from github.com/doobidoo/mcp-memory-service, where it is developed."
+  },
+  "plugins": [
+    {
+      "name": "mcp-memory-service",
+      "source": "./",
+      "description": "Semantic memory for Claude Code sessions"
+    }
+  ]
+}

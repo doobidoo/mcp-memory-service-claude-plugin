@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "memory": {
+      "command": "uvx",
+      "args": ["--from", "mcp-memory-service[sqlite]==13.2.2", "memory", "server"],
+      "env": {
+        "MCP_HYBRID_SYNC_OWNER": "http"
+      }
+    }
+  }
+}
